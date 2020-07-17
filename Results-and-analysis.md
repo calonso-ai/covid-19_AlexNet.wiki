@@ -4,7 +4,7 @@ We represent the evolution of the Accuracy for the train and validation set of t
      - CNN simple with Data Augmentation
      - AlexNet
 
-![Accuracy evolution](https://drive.google.com/file/d/1YOsW30Rgo9He6sK2YyB3TVbWY0cfsh5s/view?usp=sharing)
+![Accuracy evolution](https://user-images.githubusercontent.com/42323322/87779125-96107a80-c82c-11ea-9656-7644be2e35f5.png)
 
 In order to analyze the results, three elements will be taken as a reference, which we have previously calculated.
 
