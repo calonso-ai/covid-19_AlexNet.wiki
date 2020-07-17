@@ -40,7 +40,7 @@ To close the analysis section, it was decided to work with the AlexNet deep lear
 5) For future work, its architecture is optimized to work efficiently with GPUs.
 
 
-#REFERENCIAS
+# Referencias
 
 1.  https://stackoverflow.com/questions/26649716/how-to-show-pil-image-in-ipython-notebook
 2.  https://github.com/casperbh96/COVID-19-Detection/blob/master/Deep_Learning_for_COVID_19.ipynb
