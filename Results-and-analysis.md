@@ -1,5 +1,3 @@
-# Results and analysis
-
 We represent the evolution of the Accuracy for the train and validation set of the three models:
 
      - CNN simple
